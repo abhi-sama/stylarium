@@ -53,7 +53,6 @@ The brief asks for a self-contained page and a separate tokens file: embed the g
 
 The token format has changed over time and may not define themes, so check the current specification, record the version you used, and explain in `tokens.json` how light, dark and other themes are stored.
 Keep the product name and logo in one file under `src/`, and out of token and component names.
-Build the system so that themes can be added freely, but ship only the ones the product needs.
 
 ## Keep these in mind
 
