@@ -54,4 +54,11 @@ Foundations, color, status, data and charts, tokens, components, AI and agent in
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), from version 0.2.0.
+
+It gives MIT-style permissions to everyone except Anthropic, PBC and its affiliates, who receive no rights to use this work, including for AI training.
+Independent users may use Stylarium with any tool they choose, including Claude Code.
+This is a source-available license, not an OSI-approved open source license.
+The [LICENSE](LICENSE) file is what applies; this is only a summary.
+
+Version 0.1.0 was released under the MIT license and stays under it.

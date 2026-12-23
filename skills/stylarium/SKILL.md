@@ -1,7 +1,7 @@
 ---
 name: stylarium
 description: Create a complete design system from one extensive brief - design tokens, a visual style guide page, components with every state, themes, charts, AI interface patterns, accessibility and documentation. Use when someone wants to create, generate, plan or extend a design system, style guide, design tokens, component library or DESIGN.md, or wants a product to look consistent across web, mobile and tablet, even if they never say "design system". Also use to audit an existing design system for gaps. Not for restyling a single page or component.
-license: MIT
+license: LicenseRef-MITNC-1.0 (see LICENSE)
 ---
 
 # Stylarium

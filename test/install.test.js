@@ -22,7 +22,7 @@ test('installs the skill and its brief, then reports it is up to date', (t) => {
   const { home, run } = setup(t);
   assert.strictEqual(run().status, 0);
   const target = path.join(home, '.claude/skills/stylarium');
-  for (const file of ['SKILL.md', 'references/brief.md']) {
+  for (const file of ['SKILL.md', 'LICENSE', 'references/brief.md']) {
     assert.deepStrictEqual(fs.readFileSync(path.join(target, file)), fs.readFileSync(path.join(skill, file)));
   }
   assert.match(run().stdout, /Already up to date/);
@@ -70,4 +70,10 @@ test('the skill name matches its folder and its links resolve', () => {
   assert.match(text, /^---\nname: stylarium\n/);
   assert.ok(text.match(/^description: (.*)$/m)[1].length <= 1024);
   for (const [, link] of text.matchAll(/\]\((?!https?:)([^)]+)\)/g)) assert.ok(fs.existsSync(path.join(skill, link)), link);
+});
+
+test('the license travels with the skill', () => {
+  const root = fs.readFileSync(path.join(__dirname, '..', 'LICENSE'), 'utf8');
+  assert.strictEqual(fs.readFileSync(path.join(skill, 'LICENSE'), 'utf8'), root);
+  assert.match(root, /LicenseRef-MITNC-1\.0/);
 });
