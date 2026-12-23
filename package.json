@@ -1,0 +1,15 @@
+{
+  "name": "stylarium",
+  "version": "0.1.0",
+  "description": "An agent skill that creates a complete design system from one extensive brief: tokens, style guide, components, themes, charts, AI interfaces and accessibility.",
+  "keywords": ["agent-skill", "skill", "claude-code", "codex", "design-system", "design-tokens", "style-guide", "design-md", "accessibility"],
+  "license": "MIT",
+  "author": "abhi-sama",
+  "homepage": "https://github.com/abhi-sama/stylarium#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/abhi-sama/stylarium.git" },
+  "bugs": "https://github.com/abhi-sama/stylarium/issues",
+  "bin": { "stylarium": "bin/stylarium.js" },
+  "files": ["bin", "skills"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
